@@ -1,0 +1,6 @@
+* [Worlds of Tomorrow by Adonis VII](https://wiki.nexusmods.com/index.php/User:Adonisvii/Worlds_of_Tomorrow)
+* [Clear and Present Danger by Kelmych](http://wiki.step-project.com/User:Kelmych/Fallout3)
+* [Fear and Loathing in New Vegas by EssArrBee](http://wiki.step-project.com/User:EssArrBee/FalloutNewVegas)
+* [Viva New Vegas by Qolore7](https://hackmd.io/s/Hka6UZxqm#)
+* [Rika’s Guide to FNV Modding](https://docs.google.com/spreadsheets/d/1ci3sNT0wcrbjETw4sM7JqlK-zmcjoLqJFSjqhmTjk_0/edit?usp=sharing)
+* [Legacy of The Dragonborn Special Edition (Prerequisites) by Darkladylexy](https://wiki.step-project.com/User:DarkladyLexy/Lexys_LOTD_SE_Prerequisites)
